@@ -1,0 +1,93 @@
+/* ── Shared section layout ── */
+.section-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.section-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--gray-900);
+}
+
+.section-desc {
+  font-size: 0.8rem;
+  color: var(--gray-500);
+  margin-top: 4px;
+}
+
+/* ── Table ── */
+.table-wrap {
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+/* ── Buttons ── */
+.btn-primary {
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius);
+  padding: 9px 20px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: background 0.15s;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--primary-hover);
+}
+
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--primary);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius);
+  padding: 5px 12px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  transition: all 0.15s;
+  cursor: pointer;
+}
+
+.btn-ghost:hover {
+  background: var(--primary-light);
+  border-color: #bfdbfe;
+}
+
+/* ── State messages ── */
+.state-msg {
+  text-align: center;
+  padding: 40px;
+  color: var(--gray-500);
+  font-size: 0.875rem;
+}
+
+.state-msg.error {
+  color: var(--danger);
+  background: var(--danger-light);
+  border-radius: var(--radius);
+  border: 1px solid #fecaca;
+}
+
+.empty {
+  text-align: center;
+  padding: 40px;
+  color: var(--gray-400);
+  font-size: 0.875rem;
+}
+
+/* ── Utility ── */
+.fw-medium { font-weight: 500; }
+.text-muted { color: var(--gray-400); }
+.capitalize { text-transform: capitalize; }
